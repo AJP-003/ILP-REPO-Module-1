@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/modern-normalize/3.0.1/modern-normalize.css" integrity="sha512-gnAN+RgTMylunXI7AMg+PtcUGpKZFkZJoFIkAWvdPFRrFJz3p2tx4+9xbjILRfN7CzoViMgS8vSf06fSQzWZjA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet" />
+
+    <style>
+        .main-screen {
+            width: 100dvw;
+            height: 100dvh;
+            display: flex;
+        }
+
+        .side-bar {
+            flex: 1;
+            width: 244px;
+            background-color: #1a1a1a;
+            color: white;
+        }
+
+        .full-body{
+            flex: 5;
+        }
+
+        .main-screen > div {
+            display: flex;
+            flex-direction: column;
+        }
+
+        .main-header {
+            height: 58px;
+            border-bottom: 1px solid #757575;
+        }
+        .main-header-side {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .bar-body {
+            flex: 8;
+        }
+        .nav-list{
+            list-style: none;
+            line-height: 3;
+            padding-left: 0px;
+            font-size : 20px;
+        }
+        .nav-buttons{
+            background: none;
+            border: none;
+            color: white;
+            cursor: pointer;
+            width: 100%;
+            height: 55px;
+            display: flex;
+            padding-left: 50px;
+            align-items: center;
+            gap: 4px;
+
+        }
+        .nav-buttons:hover{
+            background-color: #383838;
+        }
+        .top-search-bar{
+        width: 400px; 
+        height: 30px; 
+        margin-left: 400px; 
+        margin-top: 15px;
+        border-radius: 20px; 
+        border:none;
+        border-bottom: 3px solid #F67667; 
+        padding-left: 10px;
+    }
+
+    .main-header-body{
+        display: flex; 
+        justify-content: space-between; 
+        align-items: center;
+    }
+    .top-left-icons, .top-right-icons{
+        display: flex; 
+        align-items: center; 
+        gap: 20px; 
+        margin-right: 50px; 
+        margin-top: 20px;
+    }
+    </style>
+</head>
+
+<body>
+    <div class="main-screen">
+        <div class="side-bar">
+            <div class="main-header main-header-side">
+                <h1>ILP REPO</h1>
+            </div>
+            <nav class="bar-body">
+                <ul class="nav-list">
+                    <li><button class="nav-buttons"><span class="material-symbols-outlined">home</span>Home</button></li>
+                    <li><button class="nav-buttons"><span class="material-symbols-outlined">group</span>Batches</button></li>
+                    <li><button class="nav-buttons">Projects</button></li>
+                    <li><button class="nav-buttons">Templates</button></li>
+                </ul>
+            </nav>
+        </div>
+        <div class="full-body">
+            <header class="main-header main-header-body">
+                <input class="top-search-bar" type="text" placeholder="Search for projects batches and trainees">
+                <div class="top-right-icons">
+                    <span class="material-symbols-outlined">bedtime</span>
+                    <span class="material-symbols-outlined">history</span>
+                    <span class="material-symbols-outlined">notifications</span>
+                </div>
+
+            </header>
+            <main class="bar-body">
+
+            </main>
+        </div>
+    </div>
+</body>
+
+</html>
